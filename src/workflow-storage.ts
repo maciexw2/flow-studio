@@ -8,7 +8,7 @@ export function parseWorkflowFile(text: string): WorkflowItem {
   const flow = file?.workflow
   if (file?.version !== 1 || typeof flow?.name !== 'string' || typeof flow.description !== 'string' ||
       !Array.isArray(flow.nodes) || !Array.isArray(flow.edges)) {
-    throw new Error('Choose a version 1 Flow Studio workflow export.')
+    throw new Error('Choose a version 1 Just Flow workflow export.')
   }
   const ids = new Set<string>()
   for (const node of flow.nodes) {

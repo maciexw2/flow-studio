@@ -37,7 +37,7 @@ export async function generateJson(settings: AiSettings, prompt: string, signal?
     if (error instanceof DOMException && error.name === 'TimeoutError') {
       throw new Error('Ollama took too long to respond. Try again with a shorter input.')
     }
-    throw new Error('Could not reach Ollama. Start Ollama and open Flow Studio on localhost.')
+    throw new Error('Could not reach Ollama. Start Ollama and open Just Flow on localhost.')
   }
 
   const result = await response.json()

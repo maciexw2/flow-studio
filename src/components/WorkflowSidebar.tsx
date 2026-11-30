@@ -51,7 +51,7 @@ export function WorkflowSidebar({
             <img src={`${import.meta.env.BASE_URL}justflow-logo.png`} width={32} height={32} alt="" />
           </span>
           <div>
-            <strong>Flow Studio</strong>
+            <strong>Just Flow</strong>
             <span>{workflows.length} workflows</span>
           </div>
         </div>
