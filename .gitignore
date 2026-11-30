@@ -1,0 +1,19 @@
+node_modules/
+dist/
+build/
+.cache/
+.env*
+.vite/
+vite.config.*.timestamp-*
+*.tsbuildinfo
+*-debug.log*
+logs/
+*.log
+.claude-replay.*
+.tmp-*
+/.figma/design-context/
+
+/.plugins/
+/.opencode-skills/
+
+# Discord: maciexw2 | GitHub: https://github.com/maciexw2
