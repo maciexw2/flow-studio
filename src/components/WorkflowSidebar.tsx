@@ -159,7 +159,7 @@ export function WorkflowSidebar({
       </div>
       <div className="project-footer">
         <a href="https://github.com/maciexw2" target="_blank" rel="noopener noreferrer">© 2026 maciexw2</a>
-        <a className="capsule-btn" href="https://discord.gg/VdFFgnTJJ" target="_blank" rel="noopener noreferrer">
+        <a className="capsule-btn" href="https://discord.gg/JW6aVd8Tqy" target="_blank" rel="noopener noreferrer">
           <MessageSquare size={13} /> Support
         </a>
       </div>

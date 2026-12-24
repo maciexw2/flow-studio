@@ -3,7 +3,7 @@
 
   <h1>Just Flow</h1>
   <p>A visual editor for building and running local AI workflows with Ollama.</p>
-  <p><a href="#quick-start">Quick start</a> · <a href="#screenshots">Screenshots</a> · <a href="https://discord.gg/VdFFgnTJJ">Join our Discord</a></p>
+  <p><a href="#quick-start">Quick start</a> · <a href="#screenshots">Screenshots</a> · <a href="https://discord.gg/JW6aVd8Tqy">Join our Discord</a></p>
 </div>
 
 ## What you can build
@@ -53,6 +53,6 @@ pnpm build
 
 ## Community
 
-For questions, feedback, or help running the project, [join our Discord](https://discord.gg/VdFFgnTJJ).
+For questions, feedback, or help running the project, [join our Discord](https://discord.gg/JW6aVd8Tqy).
 
 © 2026 [maciexw2](https://github.com/maciexw2) · Discord `maciexw2`
